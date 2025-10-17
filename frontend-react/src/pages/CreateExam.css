@@ -1,0 +1,63 @@
+.create-exam h2 {
+  margin-bottom: 20px;
+}
+
+.form-section {
+  margin-bottom: 24px;
+}
+
+.form-section h4 {
+  margin-bottom: 12px;
+  color: #0f172a;
+}
+
+select {
+  padding: 8px;
+  border: 1px solid #e5e7eb;
+  border-radius: none;
+  margin-right: 12px;
+  min-width: 200px;
+}
+
+.card-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.card {
+  padding: 14px 20px;
+  border: 2px solid #e5e7eb;
+  border-radius: none;
+  cursor: pointer;
+  background: #fff;
+  transition: all 0.2s ease;
+  text-align: center;
+  min-width: 100px;
+}
+
+.card:hover {
+  border-color: #0b5fff;
+  background: #f1f5ff;
+}
+
+.card.selected {
+  background: #0b5fff;
+  color: #fff;
+  border-color: #0b5fff;
+}
+
+.submit-btn {
+  padding: 12px 20px;
+  background: #10b981;
+  color: #fff;
+  border: none;
+  border-radius: none;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+.submit-btn:hover {
+  background: #059669;
+}

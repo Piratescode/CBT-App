@@ -1,0 +1,132 @@
+/* ===== Global Page Layout ===== */
+.page-container {
+  background: #fff;
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 2rem 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+}
+
+.page-container:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+h2 {
+  text-align: center;
+  color: #333;
+  font-size: 1.6rem;
+  margin-bottom: 1.5rem;
+  letter-spacing: 0.5px;
+}
+
+/* ===== Form Styling ===== */
+.student-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.student-form input[type="text"],
+.student-form input[type="file"],
+.student-form select {
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.3s ease;
+  background-color: #fafafa;
+}
+
+.student-form input[type="text"]:focus,
+.student-form select:focus {
+  border-color: #5b7fff;
+  background-color: #fff;
+  box-shadow: 0 0 6px rgba(91, 127, 255, 0.3);
+}
+
+/* ===== Buttons ===== */
+.student-form button {
+  background-color: #5b7fff;
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  padding: 0.8rem;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  font-size: 1rem;
+}
+
+.student-form button:hover {
+  background-color: #4666ff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(70, 102, 255, 0.3);
+}
+
+.student-form button:disabled {
+  background-color: #aaa;
+  cursor: not-allowed;
+}
+
+/* ===== File Input ===== */
+input[type="file"] {
+  border: 1px dashed #bbb;
+  background: #f9f9f9;
+  cursor: pointer;
+}
+
+input[type="file"]:hover {
+  border-color: #5b7fff;
+}
+
+/* ===== Message Display ===== */
+p {
+  text-align: center;
+  margin-top: 1.5rem;
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+/* ✅ Success Message */
+p:has(> span.success),
+p:has(.success) {
+  color: #1d9d3c;
+}
+
+/* ❌ Error Message */
+p:has(> span.error),
+p:has(.error) {
+  color: #d93025;
+}
+
+/* ===== Download Template Link ===== */
+a[download] {
+  display: inline-block;
+  margin-top: 0.8rem;
+  text-align: center;
+  text-decoration: none;
+  color: #5b7fff;
+  font-weight: 500;
+  transition: 0.25s ease;
+}
+
+a[download]:hover {
+  text-decoration: underline;
+  color: #4666ff;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 600px) {
+  .page-container {
+    margin: 1rem;
+    padding: 1.5rem;
+  }
+
+  h2 {
+    font-size: 1.3rem;
+  }
+}

@@ -1,0 +1,87 @@
+/* frontend/src/pages/StartExams.css */
+
+.page-container {
+  padding: 20px;
+  background: #f9fafb;
+  border-radius: none;
+}
+
+.page-container h2 {
+  margin-bottom: 20px;
+  color: #1e293b;
+}
+
+.exam-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: none;
+  overflow: hidden;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.exam-table th,
+.exam-table td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 14px;
+}
+
+.exam-table th {
+  background: #f1f5f9;
+  font-weight: 600;
+  color: #374151;
+}
+
+.exam-table tbody tr:hover {
+  background: #f9fafb;
+}
+
+/* Status badges */
+.status {
+  padding: 4px 8px;
+  border-radius: none;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status.active {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.status.inactive {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+/* Buttons */
+.btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: none;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-right: 6px;
+  transition: all 0.2s;
+}
+
+.start-btn {
+  background: #2563eb;
+  color: #fff;
+}
+
+.start-btn:hover {
+  background: #1d4ed8;
+}
+
+.delete-btn {
+  background: #ef4444;
+  color: #fff;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+}

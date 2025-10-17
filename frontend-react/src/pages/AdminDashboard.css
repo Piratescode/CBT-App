@@ -1,0 +1,15 @@
+.nav-link {
+  padding: 10px 12px;
+  border-radius: none;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.nav-link:hover {
+  background: #334155;
+}
+
+.nav-link.active {
+  background: #0b5fff;
+  font-weight: 600;
+}

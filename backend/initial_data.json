@@ -1,0 +1,68 @@
+[
+  {
+    "model": "exams.academicsession",
+    "pk": 1,
+    "fields": {
+      "name": "2025/2026",
+      "start_year": 2025
+    }
+  },
+  {
+    "model": "exams.term",
+    "pk": 1,
+    "fields": {
+      "session": 1,
+      "name": "First Term"
+    }
+  },
+  {
+    "model": "exams.schoolclass",
+    "pk": 1,
+    "fields": {
+      "code": "JSS1A",
+      "description": "JSS1 Arm A"
+    }
+  },
+  {
+    "model": "exams.schoolclass",
+    "pk": 2,
+    "fields": {
+      "code": "JSS1B",
+      "description": "JSS1 Arm B"
+    }
+  },
+  {
+    "model": "exams.subject",
+    "pk": 1,
+    "fields": {
+      "name": "Mathematics",
+      "classes": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "model": "exams.subject",
+    "pk": 2,
+    "fields": {
+      "name": "English",
+      "classes": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "model": "exams.Student",
+    "pk": 1,
+    "fields": {
+      "exam_number": "2025/JSS1A/001",
+      "surname": "Doe",
+      "firstname": "John",
+      "othernames": "Michael",
+      "gender": "M",
+      "school_class": 1
+    }
+  }
+]

@@ -1,0 +1,256 @@
+/* Overall container */
+.exam-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f8fafc;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ================= HEADER ================= */
+.exam-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #1e293b;
+  color: #fff;
+  padding: 0.6rem 1rem;
+  border-bottom: 2px solid #0f172a;
+}
+
+.subject-tabs {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.subject-btn {
+  padding: 0.4rem 0.9rem;
+  border: none;
+  border-radius: none;
+  background: #334155;
+  color: #fff;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.2s;
+}
+
+.subject-btn:hover {
+  background: #475569;
+}
+
+.subject-btn.active {
+  background: #0ea5e9;
+}
+
+.timer {
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #facc15;
+}
+
+.calc-btn {
+  background: #22c55e;
+  color: #fff;
+  border: none;
+  border-radius: none;
+  padding: 0.4rem 0.8rem;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-left: 0.8rem;
+}
+
+.calc-btn:hover {
+  background: #15803d;
+}
+
+.submit-btn {
+  background: #ef4444;
+  color: #fff;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: none;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background: #dc2626;
+}
+
+/* ================= PHOTOCARD ================= */
+.photocard {
+  background: #fff;
+  padding: 1rem;
+  margin: 0.8rem;
+  border: 1px solid #e2e8f0;
+  border-radius: none;
+  max-width: 260px;
+  text-align: center;
+  font-size: 0.9rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.passport {
+  width: 90px;
+  height: 100px;
+  object-fit: cover;
+  border: 1px solid #cbd5e1;
+  margin-bottom: 0.6rem;
+}
+
+.photocard p {
+  margin: 0.2rem 0;
+  color: #334155;
+}
+
+/* ================= QUESTION AREA ================= */
+.question-block {
+  background: #fff;
+  flex: 1;
+  margin: 0.8rem;
+  padding: 1rem;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.question-text {
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.7rem;
+  padding: 0.6rem;
+  border: 1px solid #cbd5e1;
+  border-radius: none;
+  cursor: pointer;
+  background: #f9fafb;
+  transition: border 0.2s, background 0.2s;
+}
+
+.option:hover {
+  border-color: #2563eb;
+  background: #f0f9ff;
+}
+
+.option input {
+  margin-right: 0.6rem;
+}
+
+/* ================= NAVIGATION ================= */
+.nav-controls {
+  display: flex;
+  justify-content: space-between;
+  margin: 1rem 0.8rem 0;
+}
+
+.nav-controls button {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: none;
+  background: #2563eb;
+  color: #fff;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.nav-controls button:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+}
+
+/* ================= PAGINATION ================= */
+.pagination {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(40px, 1fr));
+  gap: 0.4rem;
+  margin: 1rem 0.8rem;
+}
+
+.page-btn {
+  padding: 0.6rem;
+  border: none;
+  border-radius: none;
+  font-size: 0.9rem;
+  cursor: pointer;
+  color: #fff;
+  transition: background 0.2s;
+}
+
+.page-btn.unanswered {
+  background: #dc2626; /* red */
+}
+
+.page-btn.answered {
+  background: #16a34a; /* green */
+}
+
+.page-btn.active {
+  background: #2563eb; /* blue */
+}
+
+/* ================= CALCULATOR POPUP ================= */
+.calc-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(15, 23, 42, 0.75);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 50;
+}
+
+.calc-box {
+  background: #fff;
+  padding: 1rem;
+  border-radius: none;
+  width: 420px;
+  max-width: 90%;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+  position: relative;
+}
+
+.close-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: #ef4444;
+  color: #fff;
+  border: none;
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.close-btn:hover {
+  background: #dc2626;
+}
+
+/* ================= INSTRUCTIONS ================= */
+.instructions {
+  margin: auto;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  max-width: 600px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.instructions h2 {
+  margin-bottom: 0.5rem;
+  color: #1e293b;
+}
+
+.instructions h3 {
+  margin-top: 1rem;
+  color: #0f172a;
+}

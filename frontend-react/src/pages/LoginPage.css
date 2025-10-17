@@ -1,0 +1,106 @@
+.Student-login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #8e9ebc, #dedfdf);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.Student-login-form {
+  background: #fff;
+  padding: 40px 30px;
+  /* border-radius: 12px; */
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.15);
+  width: 460px;
+  text-align: center;
+  position: relative;
+}
+
+/* School Logo */
+.school-logo {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+/* School Name */
+.Student-login-form h2 {
+  margin: 5px 0 10px;
+  font-size: 22px;
+  font-weight: 600;
+  color: #1e3c72;
+}
+
+/* School Motto */
+.school-motto {
+  font-size: 14px;
+  font-style: italic;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+/* Form group */
+.form-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #444;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #ccc;
+  /* border-radius: none; */
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.form-group input:focus {
+  border-color: #2a5298;
+  box-shadow: 0 0 0 3px rgba(42, 82, 152, 0.2);
+}
+
+.error {
+  color: #e63946;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+/* Login Button */
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: #2a5298;
+  border: none;
+  /* border-radius: none; */
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.login-btn:hover {
+  background: #1e3c72;
+}
+
+.login-btn:active {
+  background: #142850;
+}
+
+/* Footer Watermark */
+.footer-watermark {
+  margin-top: 20px;
+  font-size: 12px;
+  color: #aaa;
+}
